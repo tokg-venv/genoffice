@@ -41,6 +41,8 @@ mod refs;
 mod sparklines;
 mod table_styles;
 #[cfg(test)]
+mod legacy_xls_tests;
+#[cfg(test)]
 mod tests;
 mod types;
 mod valueless_cells;
